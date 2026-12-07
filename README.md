@@ -28,7 +28,6 @@ Security Monitoring & Log Analysis
 
 🧰 Technologies & Tools
 
-Technology                           | Purpose
 Splunk Enterprise 10.6.2.5           | SIEM and log analysis
 Ubuntu Server                        | SIEM server operating system
 Windows 11                           | Endpoint monitoring
