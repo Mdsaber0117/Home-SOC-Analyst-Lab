@@ -1,0 +1,28 @@
+# Virtual Machine Files
+*.vmdk
+*.vmem
+*.vmsn
+*.vmsd
+*.nvram
+*.vdi
+*.vbox
+
+# Logs and Event Files
+*.log
+*.evtx
+
+# Sensitive Information
+.env
+.env.*
+*.pem
+*.key
+secrets/
+credentials/
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+
+# Temporary Files
+*.tmp
+*.bak
