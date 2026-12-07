@@ -4,14 +4,14 @@ This document provides an overview of the setup and configuration of my Home SOC
 
 1. Lab Environment
 
-Component | Configuration
-SIEM Server | OS Ubuntu Server
-Endpoint OS | Windows 11
-Hypervisor | VMware Workstation
-SIEM Platform | Splunk Enterprise 10.6.2.5
-Log Forwarder | Splunk Universal Forwarder 10.6.2.5
-Endpoint Monitoring | Microsoft Sysmon
-Data Receiving Port | TCP 9997
+Component = Configuration |
+SIEM Server = OS Ubuntu Server |
+Endpoint OS = Windows 11 |
+Hypervisor = VMware Workstation | 
+SIEM Platform = Splunk Enterprise 10.6.2.5 |
+Log Forwarder = Splunk Universal Forwarder 10.6.2.5 |
+Endpoint Monitoring = Microsoft Sysmon |
+Data Receiving Port = TCP 9997
 
 2. Splunk Enterprise – Ubuntu Server
 
